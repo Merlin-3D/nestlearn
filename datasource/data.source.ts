@@ -13,7 +13,7 @@ export default new DataSource({
   entities: [__dirname + '/../**/*.entity{.ts,.js}'],
   synchronize: false,
   migrationsRun: false,
-  migrations: [__dirname + '/datasource/migration/**/*{.js,.ts}'],
+  migrations: [__dirname + '/migrations/**/*{.js,.ts}'],
   migrationsTableName: '_migrations',
-  migrationsTransactionMode: 'all',
+  logger: 'debug',
 });

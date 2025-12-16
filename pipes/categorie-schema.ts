@@ -6,4 +6,4 @@ export const createCategoriesSchema = z
   })
   .required();
 
-export type CreateCatDto = z.infer<typeof createCategoriesSchema>;
+export type CreateCategoriesDto = z.infer<typeof createCategoriesSchema>;
